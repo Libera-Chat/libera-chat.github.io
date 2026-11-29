@@ -34,6 +34,7 @@ These instructions are for `PLAIN` (username+password) authentication.
 - [Konversation](http://userbase.kde.org/Konversation/Configuring_SASL_authentication)
 - [KVIrc](/guides/kvirc)
 - [LimeChat](/guides/limechat)
+- [Mango](https://mangoirc.chat/docs/sasl/)
 - [mIRC](/guides/mirc)
 - [Pidgin](/guides/pidgin)
 - [Quassel](/guides/quassel)
