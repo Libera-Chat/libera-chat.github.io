@@ -195,9 +195,9 @@ right of the screen to save.
 
 ### ERC (Emacs)
 
-1. When generating the keypair, save the certificate and private key to separate files (i.e. pass separate paths to `-out` and `-keyout` specifically).
-   Alternatively, open the unified .pem file and copy the certificate and private key portions into separate files.
-3. When connecting to ERC using the `erc-tls` function, pass the `:client-certificate` keyword option with the paths to the cert and key:
+1. When generating the keypair, save the private key and certificate to separate files (i.e. pass separate paths to `-keyout` and `-out` respectively).
+   Alternatively, open the unified .pem file and copy the private key and certificate portions into separate files.
+3. When connecting to ERC using the `erc-tls` function, pass the `:client-certificate` keyword option with the paths to the private key and cert, in that order:
 
 ```
 (erc-tls :server "irc.libera.chat"
