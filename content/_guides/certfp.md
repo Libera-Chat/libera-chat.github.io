@@ -193,6 +193,19 @@ right of the screen to save.
    The file must contain both the certificate and private key.
 7. Click the OK button.
 
+### ERC (Emacs)
+
+1. When generating the keypair, save the private key and certificate to separate files (i.e. pass separate paths to `-keyout` and `-out` respectively).
+   Alternatively, open the unified .pem file and copy the private key and certificate portions into separate files.
+3. When connecting to ERC using the `erc-tls` function, pass the `:client-certificate` keyword option with the paths to the private key and cert, in that order:
+
+```
+(erc-tls :server "irc.libera.chat"
+         :port 6697
+         :nick "yournick"
+         :client-certificate '("/path/to/libera.key" "/path/to/libera.cert"))
+```
+
 ## Add your fingerprint to NickServ
 
 You can then check whether you have a fingerprint by using `whois` on yourself:
